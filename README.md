@@ -8,7 +8,7 @@
 
 Software engineer at **Signify** in Bengaluru, building mobile apps and backend services with **Java, Kotlin and Spring Boot**. Off the clock I'm usually in Linux, side projects, or the next rabbit hole.
 
-<h2 align="center">Stack</h2>
+## Stack
 
 <div align="center">
 
@@ -16,7 +16,7 @@ Software engineer at **Signify** in Bengaluru, building mobile apps and backend 
 
 </div>
 
-<h2 align="center">GitHub</h2>
+## GitHub
 
 <div align="center">
 
