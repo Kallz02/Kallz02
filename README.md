@@ -12,7 +12,7 @@ Software engineer at **Signify** in Bengaluru, building mobile apps and backend 
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Kallz02/Kallz02/main/assets/stack-dark.svg" width="100%" alt="Java, Kotlin, Spring Boot, React, Svelte, Python, Linux, Docker, Git, Jenkins" />
+<img src="https://raw.githubusercontent.com/Kallz02/Kallz02/main/assets/stack-brand.svg" width="100%" alt="Java, Kotlin, Spring Boot, React, Svelte, Python, Linux, Docker, Git, Jenkins" />
 
 </div>
 
@@ -20,7 +20,7 @@ Software engineer at **Signify** in Bengaluru, building mobile apps and backend 
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Kallz02/Kallz02/main/assets/stats-row-dark.svg" width="100%" alt="Kallz02's GitHub stats and top languages" />
+<img src="https://raw.githubusercontent.com/Kallz02/Kallz02/main/assets/stats-row-brand.svg" width="100%" alt="Kallz02's GitHub stats and top languages" />
 
 <br />
 
