@@ -36,6 +36,6 @@ Software engineer at **Signify** in Bengaluru, building mobile apps and backend 
 
 <div align="center">
 
-<a href="https://akshayk.dev"><img src="https://raw.githubusercontent.com/Kallz02/Kallz02/main/assets/link-portfolio-dark.svg" alt="Portfolio: akshayk.dev" /></a> <a href="https://www.linkedin.com/in/akshay-kalathil/"><img src="https://raw.githubusercontent.com/Kallz02/Kallz02/main/assets/link-linkedin-dark.svg" alt="LinkedIn: akshay-kalathil" /></a> <a href="https://blog.akshayk.dev"><img src="https://raw.githubusercontent.com/Kallz02/Kallz02/main/assets/link-blog-dark.svg" alt="Writing: blog.akshayk.dev" /></a> <a href="mailto:akshay@akshayk.dev"><img src="https://raw.githubusercontent.com/Kallz02/Kallz02/main/assets/link-email-dark.svg" alt="Email: akshay@akshayk.dev" /></a>
+<a href="https://akshayk.dev"><img src="https://raw.githubusercontent.com/Kallz02/Kallz02/main/assets/link-portfolio-brand.svg" alt="Portfolio: akshayk.dev" /></a> <a href="https://www.linkedin.com/in/akshay-kalathil/"><img src="https://raw.githubusercontent.com/Kallz02/Kallz02/main/assets/link-linkedin-brand.svg" alt="LinkedIn: akshay-kalathil" /></a> <a href="https://blog.akshayk.dev"><img src="https://raw.githubusercontent.com/Kallz02/Kallz02/main/assets/link-blog-brand.svg" alt="Writing: blog.akshayk.dev" /></a> <a href="mailto:akshay@akshayk.dev"><img src="https://raw.githubusercontent.com/Kallz02/Kallz02/main/assets/link-email-brand.svg" alt="Email: akshay@akshayk.dev" /></a>
 
 </div>
