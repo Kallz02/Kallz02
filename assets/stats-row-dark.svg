@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="196" viewBox="0 0 880 196" role="img" aria-labelledby="title desc">
+  <title id="title">Kallz02 GitHub stats</title>
+  <desc id="desc">Stars 2, commits 937, pull requests 9, issues 1; top languages Python, JavaScript, Svelte, TypeScript, HTML, CSS</desc>
+  <rect x="0.5" y="0.5" width="512" height="195" rx="12" fill="#000000" stroke="#2b2b2b"/>
+  <text x="24" y="36" font-family="Inter Tight, Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#ffffff">GitHub Stats</text>
+  <g>
+    <polygon points="30.00,55.80 31.64,59.74 35.90,60.08 32.65,62.86 33.64,67.02 30.00,64.79 26.36,67.02 27.35,62.86 24.10,60.08 28.36,59.74" fill="none" stroke="#a3a3a3" stroke-width="1.8" stroke-linejoin="round"/><text x="48" y="66" font-family="Inter Tight, Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#ffffff">Total Stars Earned:</text><text x="360" y="66" text-anchor="end" font-family="Inter Tight, Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">2</text>
+    <circle cx="30" cy="86" r="3.4" fill="none" stroke="#a3a3a3" stroke-width="1.8"/><line x1="30" y1="79" x2="30" y2="82.6" stroke="#a3a3a3" stroke-width="1.8"/><line x1="30" y1="89.4" x2="30" y2="93" stroke="#a3a3a3" stroke-width="1.8"/><text x="48" y="90" font-family="Inter Tight, Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#ffffff">Total Commits (last year):</text><text x="360" y="90" text-anchor="end" font-family="Inter Tight, Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">937</text>
+    <circle cx="26" cy="114" r="2.4" fill="none" stroke="#a3a3a3" stroke-width="1.8"/><circle cx="34" cy="105" r="2.4" fill="none" stroke="#a3a3a3" stroke-width="1.8"/><path d="M 26 111.6 C 26 105, 34 108, 34 102.6" fill="none" stroke="#a3a3a3" stroke-width="1.8" stroke-linecap="round"/><line x1="34" y1="107.4" x2="34" y2="111" stroke="#a3a3a3" stroke-width="1.8" stroke-linecap="round"/><text x="48" y="114" font-family="Inter Tight, Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#ffffff">Total PRs:</text><text x="360" y="114" text-anchor="end" font-family="Inter Tight, Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">9</text>
+    <circle cx="30" cy="134" r="5.2" fill="none" stroke="#a3a3a3" stroke-width="1.8"/><circle cx="30" cy="134" r="1.7" fill="#a3a3a3"/><text x="48" y="138" font-family="Inter Tight, Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#ffffff">Total Issues:</text><text x="360" y="138" text-anchor="end" font-family="Inter Tight, Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">1</text>
+    <rect x="25" y="152" width="10" height="12" rx="2" fill="none" stroke="#a3a3a3" stroke-width="1.8"/><line x1="28" y1="156" x2="32" y2="156" stroke="#a3a3a3" stroke-width="1.6"/><line x1="28" y1="160" x2="32" y2="160" stroke="#a3a3a3" stroke-width="1.6"/><text x="48" y="162" font-family="Inter Tight, Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#ffffff">Contributed to (last year):</text><text x="360" y="162" text-anchor="end" font-family="Inter Tight, Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">2</text>
+  </g>
+  <g transform="rotate(-90 444 106)">
+    <circle cx="444" cy="106" r="42" fill="none" stroke="#2b2b2b" stroke-width="9"/>
+    <circle cx="444" cy="106" r="42" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round" stroke-dasharray="163.6 263.9"/>
+  </g>
+  <text x="444" y="115" text-anchor="middle" font-family="Inter Tight, Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="27" font-weight="800" fill="#ffffff">C+</text>
+
+  <rect x="528.5" y="0.5" width="351" height="195" rx="12" fill="#000000" stroke="#2b2b2b"/>
+  <text x="552" y="36" font-family="Inter Tight, Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#ffffff">Top Languages</text>
+  <g>
+    <rect x="552.0" y="54" width="103.5" height="9" rx="4.5" fill="#ffffff"/>
+    <rect x="658.5" y="54" width="92.6" height="9" rx="4.5" fill="#b8b8b8"/>
+    <rect x="754.2" y="54" width="29.5" height="9" rx="4.5" fill="#8c8c8c"/>
+    <rect x="786.7" y="54" width="24.7" height="9" rx="4.5" fill="#6b6b6b"/>
+    <rect x="814.3" y="54" width="20.3" height="9" rx="4.5" fill="#4d4d4d"/>
+    <rect x="837.7" y="54" width="14.3" height="9" rx="4.5" fill="#333333"/>
+  </g>
+  <g>
+    <circle cx="556" cy="84" r="4" fill="#ffffff"/><text x="566" y="88" font-family="Inter Tight, Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#ffffff">Python 35.16%</text>
+    <circle cx="712" cy="84" r="4" fill="#b8b8b8"/><text x="722" y="88" font-family="Inter Tight, Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#ffffff">JavaScript 31.57%</text>
+    <circle cx="556" cy="110" r="4" fill="#8c8c8c"/><text x="566" y="114" font-family="Inter Tight, Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#ffffff">Svelte 10.72%</text>
+    <circle cx="712" cy="110" r="4" fill="#6b6b6b"/><text x="722" y="114" font-family="Inter Tight, Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#ffffff">TypeScript 9.14%</text>
+    <circle cx="556" cy="136" r="4" fill="#4d4d4d"/><text x="566" y="140" font-family="Inter Tight, Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#ffffff">HTML 7.70%</text>
+    <circle cx="712" cy="136" r="4" fill="#333333"/><text x="722" y="140" font-family="Inter Tight, Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#ffffff">CSS 5.72%</text>
+  </g>
+</svg>
