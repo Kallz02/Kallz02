@@ -20,15 +20,15 @@ Software engineer at **Signify** in Bengaluru, building mobile apps and backend 
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Kallz02/Kallz02/main/assets/stats-row-brand.svg" width="100%" alt="Kallz02's GitHub stats and top languages" />
+<img src="https://raw.githubusercontent.com/Kallz02/Kallz02/main/assets/stats-row-coral.svg" width="100%" alt="Kallz02's GitHub stats and top languages" />
 
 <br />
 
-<img src="https://raw.githubusercontent.com/Kallz02/Kallz02/main/assets/streak-dark.svg" width="100%" alt="Kallz02's contribution streak: 4,460 total contributions, 8 day current streak, 21 day longest streak" />
+<img src="https://raw.githubusercontent.com/Kallz02/Kallz02/main/assets/streak-coral.svg" width="100%" alt="Kallz02's contribution streak: 4,460 total contributions, 8 day current streak, 21 day longest streak" />
 
 <br />
 
-<img src="https://raw.githubusercontent.com/Kallz02/Kallz02/main/assets/contributions-dark.svg" width="100%" alt="Kallz02's contribution heatmap for the last year: 3,048 contributions across 124 active days" />
+<img src="https://raw.githubusercontent.com/Kallz02/Kallz02/main/assets/contributions-coral.svg" width="100%" alt="Kallz02's contribution heatmap for the last year: 3,048 contributions across 124 active days" />
 
 </div>
 
